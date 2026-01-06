@@ -1,0 +1,9 @@
+{
+    "trip": "model.Trip@6ae3a2e9",
+    "itinerary": [{
+        "activity": "sightseeing",
+        "endDate": "2025-11-31",
+        "destination": "Japan",
+        "startDate": "2025-10-31"
+    }]
+}

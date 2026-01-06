@@ -1,0 +1,17 @@
+{
+    "trip": "model.Trip@62ee68d8",
+    "itinerary": [
+        {
+            "activity": "skiing",
+            "endDate": "2025-11-10",
+            "destination": "Japan",
+            "startDate": "2025-10-31"
+        },
+        {
+            "activity": "snowboarding",
+            "endDate": "2023-09-01",
+            "destination": "Canada",
+            "startDate": "2023-08-13"
+        }
+    ]
+}
